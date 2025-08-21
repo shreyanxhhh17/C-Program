@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Devera – Discussion</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #1e1e1e;
+      color: #f1f1f1;
+    }
+
+    .discussion-wrapper {
+      max-width: 960px;
+      margin: 50px auto;
+      padding: 30px;
+      background: #2a2a2a;
+      border-radius: 14px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    }
+
+    .discussion-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .discussion-header h2 {
+      font-size: 24px;
+      color: #00e1ff;
+      margin: 0;
+    }
+
+    .messages-box {
+      max-height: 450px;
+      overflow-y: auto;
+      background: #1f1f1f;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #414361;
+    }
+
+    .message {
+      margin-bottom: 18px;
+      padding: 14px;
+      border-radius: 10px;
+      background-color: #323232;
+      position: relative;
+    }
+
+    .message.owner {
+      background-color: #3a3a3a;
+      border-left: 4px solid #00e1ff;
+    }
+
+    .message .user {
+      font-weight: 600;
+      color: #00e1ff;
+      margin-bottom: 4px;
+    }
+
+    .message .text {
+      color: #ccc;
+    }
+
+    .input-area {
+      display: flex;
+      margin-top: 25px;
+      gap: 12px;
+    }
+
+    .input-area input {
+      flex: 1;
+      padding: 14px;
+      background-color: #2e2e2e;
+      border: 1px solid #414361;
+      border-radius: 10px;
+      color: #fff;
+      font-size: 15px;
+    }
+
+    .input-area button {
+      background-color: #00e1ff;
+      border: none;
+      color: #1e1e1e;
+      padding: 14px 20px;
+      font-weight: 600;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .input-area button:hover {
+      background-color: #00bcd4;
+    }
+
+    ::placeholder {
+      color: #aaa;
+    }
+
+    /* Scrollbar Styling */
+    .messages-box::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .messages-box::-webkit-scrollbar-thumb {
+      background-color: #555;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="discussion-wrapper">
+    <div class="discussion-header">
+      <h2>Discussion – E-Commerce App 🚀</h2>
+    </div>
+
+    <div class="messages-box">
+      <div class="message owner">
+        <div class="user">Shreyansh (Owner)</div>
+        <div class="text">Let’s finish the landing UI today. I’ll assign roles next.</div>
+      </div>
+
+      <div class="message">
+        <div class="user">Aman</div>
+        <div class="text">I’ll work on the navbar and hero section today.</div>
+      </div>
+
+      <div class="message">
+        <div class="user">Kavya</div>
+        <div class="text">I’ve setup the initial backend. Can connect frontend now.</div>
+      </div>
+    </div>
+
+    <div class="input-area">
+      <input type="text" placeholder="Type your message..." />
+      <button>Send</button>
+    </div>
+  </div>
+</body>
+</html>

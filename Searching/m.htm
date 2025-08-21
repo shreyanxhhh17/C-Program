@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Group Overview</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #1e1e1e;
+      color: #f0f0f0;
+    }
+
+    .container {
+      padding: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .header {
+      font-size: 28px;
+      margin-bottom: 20px;
+      font-weight: bold;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .group-box {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .members, .settings {
+      background-color: #2b2b2b;
+      padding: 20px;
+      flex: 1;
+      min-width: 280px;
+      border-radius: 10px;
+    }
+
+    .members h3, .settings h3 {
+      color: #00bcd4;
+      margin-bottom: 15px;
+    }
+
+    .member {
+      margin: 10px 0;
+      padding: 8px;
+      background: #3a3a3a;
+      border-radius: 6px;
+    }
+
+    .settings label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    .settings input[type="text"],
+    .settings textarea {
+      width: 100%;
+      padding: 8px;
+      border-radius: 5px;
+      border: none;
+      background-color: #414361;
+      color: #fff;
+    }
+
+    .settings .button {
+      margin-top: 10px;
+      background-color: #2196f3;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .bottom-buttons {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .bottom-buttons button {
+      background-color: #4caf50;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">Group: E-Commerce Team</div>
+    <div class="group-box">
+      <div class="members">
+        <h3>Members</h3>
+        <div class="member">👑 Shreyansh (Owner)</div>
+        <div class="member">👤 Aryan (Frontend Dev)</div>
+        <div class="member">👤 Priya (Backend Dev)</div>
+        <div class="member">👤 Simran (UI/UX Designer)</div>
+      </div>
+      <div class="settings">
+        <h3>Group Settings</h3>
+        <label>Group Name</label>
+        <input type="text" value="E-Commerce" />
+
+        <label>Description</label>
+        <textarea rows="3">MERN stack application</textarea>
+
+        <label>Tech Stack</label>
+        <input type="text" value="React, Node, MongoDB" />
+
+        <label>Visibility</label>
+        <input type="text" value="Private" />
+
+        <label>Invite Link</label>
+        <input type="text" value="https://devera/join/ecommerce" />
+
+        <label>
+          <input type="checkbox" checked /> Mute Notifications
+        </label>
+
+        <button class="button">Leave Group</button>
+      </div>
+    </div>
+
+    <div class="bottom-buttons">
+      <button>📅 Timeline</button>
+      <button>💬 Discussion</button>
+    </div>
+  </div>
+</body>
+</html>

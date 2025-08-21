@@ -1,0 +1,3 @@
+C:/Users/pvttr/Desktop/Shreyansh/C- Program/Makefile/cmake/build/CMakeFiles/final.dir
+C:/Users/pvttr/Desktop/Shreyansh/C- Program/Makefile/cmake/build/CMakeFiles/edit_cache.dir
+C:/Users/pvttr/Desktop/Shreyansh/C- Program/Makefile/cmake/build/CMakeFiles/rebuild_cache.dir

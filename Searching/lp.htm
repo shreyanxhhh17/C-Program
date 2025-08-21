@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Devera | Project History</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #1e1e1e;
+      color: #ffffff;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .hero img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      margin-bottom: 16px;
+      border: 2px solid #7b61ff;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .hero p {
+      color: #b0b0b0;
+      font-size: 1rem;
+      margin-top: 10px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      border-radius: 16px;
+      padding: 20px;
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #7b61ff;
+      box-shadow: 0 0 20px rgba(123, 97, 255, 0.2);
+    }
+
+    .project-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .tech-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0;
+    }
+
+    .tag {
+      background-color: #2f2f2f;
+      color: #ccc;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+    }
+
+    .description {
+      font-size: 0.9rem;
+      color: #d0d0d0;
+      margin-bottom: 12px;
+    }
+
+    .github-link {
+      color: #7b61ff;
+      text-decoration: none;
+      font-weight: 500;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
+    .github-link:hover {
+      text-decoration: underline;
+    }
+
+    .status {
+      font-size: 0.75rem;
+      padding: 6px 14px;
+      border-radius: 20px;
+      display: inline-block;
+      background-color: #7b61ff;
+      color: #fff;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 50px;
+      color: #888;
+      font-size: 0.85rem;
+    }
+
+    @media(max-width: 480px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="hero">
+      <img src="https://avatars.githubusercontent.com/u/9919?s=280&v=4" alt="Profile">
+      <h1>Shreyansh’s Project Showcase</h1>
+      <p>A journey of collaboration, real-world development, and creativity.</p>
+    </div>
+
+    <div class="projects">
+
+      <!-- Card 1 -->
+      <div class="card">
+        <div class="project-title">Devera Platform</div>
+        <div class="tech-tags">
+          <span class="tag">React</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">MongoDB</span>
+        </div>
+        <div class="description">A full-stack platform for students and developers to team up, set project timelines, and build real projects together.</div>
+        <a href="https://github.com/yourusername/devera" target="_blank" class="github-link">🔗 View on GitHub</a>
+        <div class="status">✅ Completed</div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <div class="project-title">StudySync</div>
+        <div class="tech-tags">
+          <span class="tag">Vue</span>
+          <span class="tag">Firebase</span>
+        </div>
+        <div class="description">An interest-based study group platform for learners to collaborate, share notes, and grow together.</div>
+        <a href="https://github.com/yourusername/studysync" target="_blank" class="github-link">🔗 View on GitHub</a>
+        <div class="status">⭐ Featured</div>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      ✨ Powered by Devera | Designed by Shreyansh © 2025
+    </div>
+
+  </div>
+
+</body>
+</html>

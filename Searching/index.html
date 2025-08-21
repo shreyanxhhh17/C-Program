@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Profile | Devera</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #1e1e1e;
+      color: #fff;
+      display: flex;
+      height: 100vh;
+    }
+
+    .left-panel {
+      width: 30%;
+      background-color: #2a2a2a;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      border-right: 1px solid #414361;
+    }
+
+    .profile-pic {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background-color: #414361;
+      margin-bottom: 20px;
+    }
+
+    .username {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .user-bio {
+      font-size: 14px;
+      color: #ccc;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .user-details {
+      font-size: 14px;
+      color: #aaa;
+      margin-top: 10px;
+    }
+
+    .right-panel {
+      width: 70%;
+      padding: 30px;
+    }
+
+    .section-title {
+      font-size: 20px;
+      margin-bottom: 20px;
+      color: #FF914D;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      background-color: #2a2a2a;
+      border: 1px solid #414361;
+      border-radius: 5px;
+      color: #fff;
+    }
+
+    .save-btn {
+      background-color: #FF914D;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 5px;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .save-btn:hover {
+      background-color: #e77c3a;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="left-panel">
+    <div class="profile-pic"></div>
+    <div class="username">John Doe</div>
+    <div class="user-bio">MERN developer passionate about team collaboration.</div>
+    <div class="user-details">Joined: Jan 2024</div>
+    <div class="user-details">Role: Team Member</div>
+  </div>
+
+  <div class="right-panel">
+    <div class="section-title">Account Settings</div>
+
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input type="email" id="email" value="johndoe@example.com">
+    </div>
+
+    <div class="form-group">
+      <label for="password">New Password</label>
+      <input type="password" id="password" placeholder="********">
+    </div>
+
+    <div class="form-group">
+      <label for="confirm-password">Confirm Password</label>
+      <input type="password" id="confirm-password" placeholder="********">
+    </div>
+
+    <button class="save-btn">Save Changes</button>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,2 @@
+Learning C prog.
+Hello everyone

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Project Timeline with Status</title>
+  <style>
+    body {
+      background: #1e1e1e;
+      font-family: sans-serif;
+      color: #f0f0f0;
+      padding: 40px;
+    }
+
+    .timeline-container {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .task {
+      background: #2b2b2b;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-left: 6px solid #555;
+      border-radius: 8px;
+      position: relative;
+    }
+
+    .task.done { border-color: #4caf50; }
+    .task.working { border-color: #2196f3; }
+    .task.pending { border-color: #999; }
+    .task.expired { border-color: #f44336; }
+
+    .task h3 {
+      margin: 0 0 10px;
+    }
+
+    .badge {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      padding: 5px 10px;
+      font-size: 0.8rem;
+      border-radius: 5px;
+      text-transform: uppercase;
+    }
+
+    .done .badge { background: #4caf50; }
+    .working .badge { background: #2196f3; }
+    .pending .badge { background: #999; }
+    .expired .badge { background: #f44336; }
+
+    .task button {
+      padding: 8px 15px;
+      border: none;
+      border-radius: 5px;
+      background: #4caf50;
+      color: white;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .task button:disabled {
+      background: #777;
+      cursor: not-allowed;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="timeline-container">
+    <h2>Project Timeline - E-commerce App</h2>
+
+    <div class="task done">
+      <h3>UI Design</h3>
+      <p>Design all UI screens for user and admin panel.</p>
+      <span class="badge">Done</span>
+      <button disabled>Completed</button>
+    </div>
+
+    <div class="task working">
+      <h3>Frontend Development</h3>
+      <p>Build frontend with ReactJS, implement routing.</p>
+      <span class="badge">Working</span>
+      <button>Mark as Done</button>
+    </div>
+
+    <div class="task pending">
+      <h3>Backend API</h3>
+      <p>Setup Express.js backend with MongoDB integration.</p>
+      <span class="badge">Pending</span>
+    </div>
+
+    <div class="task expired">
+      <h3>Integration Testing</h3>
+      <p>Test and deploy on Vercel and MongoDB Atlas.</p>
+      <span class="badge">Expired</span>
+    </div>
+  </div>
+
+</body>
+</html>
